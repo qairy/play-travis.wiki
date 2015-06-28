@@ -40,31 +40,29 @@ view : `interface.web.video.post`
 | description | true | 動画の説明       |
 | video       | true | 動画ファイル      |
 
-### GET /video/:id - 動画視聴ページ
+### GET /video/:id - 動画視聴ページ [User/HTML]
 
 controller : `controller.web.video.VideoController.watchPage(id: Long)`
 
 view : `interface.web.video.index`
 
-### GET /video/:id/stream　- 動画ストリーミング
+### GET /video/:id/stream　- 動画ストリーミング [User/PartialContent]
 
 controller : `controller.web.video.VideoController.streaming(id: Long)`
 
 view : なし
 
-### GET /video/:id/thumbnail - 動画サムネイルストリーミング
+### GET /video/:id/thumbnail - 動画サムネイルストリーミング [User/PartialContent]
 
 controller : `controller.web.video.VideoController.streaming(id: Long)`
 
 view : なし
 
-### GET /videos/search - 動画検索結果ページ
+### GET /videos/search - 動画検索結果ページ [Free/HTML]
 
 controller : `controller.web.video.VideoController.search(keyword: String)`
 
 view : `interface.web.video.list`
-
-- バラメタ :
 
 | 名前 | 必須 | 説明 |
 |:-----------:|:----:|:--------------:|
