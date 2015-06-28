@@ -34,7 +34,7 @@ controller : `controller.web.video.VideoController.post`
 
 view : `interface.web.video.post`
 
-| name | 必須 | 説明 |
+| 名前 | 必須 | 説明 |
 |:-----------:|:----:|:--------------:|
 | title       | true | 動画のタイトル    |
 | description | true | 動画の説明       |
