@@ -2,19 +2,19 @@
 
 ## Application
 
-### GET / - nicofraトップページ [Free / Html]
+### GET / - nicofraトップページ [Free/HTML]
 
 controller : `controller.web.Application.index`
 
 view : `interface.web.top`
 
-### GET /login - ログイン実行 [Free/Html]
+### GET /login - ログイン実行 [Free/HTML]
 
 controller : `controller.web.Application.login`
 
 view : `interface.web.top`
 
-### GET /logout - ログアウト実行 [Free/Html]
+### GET /logout - ログアウト実行 [Free/HTML]
 
 controller : `controller.web.Application.logout`
 
@@ -22,13 +22,13 @@ view : `interface.web.top`
 
 ## Video
 
-### GET /video/post - 動画投稿ページ
+### GET /video/post - 動画投稿ページ [User/HTML]
 
 controller : `controller.web.video.VideoController.postPage`
 
 view : `interface.web.video.post`
 
-### POST /video/post - 動画投稿
+### POST /video/post - 動画投稿 [User/HTML]
 
 controller : `controller.web.video.VideoController.post`
 
