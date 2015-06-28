@@ -45,7 +45,7 @@ view : `interface.web.video.post`
 - バラメタ :
 
 | name | 必須 | 説明 |
-|:-----------:|:-- -:|:--------------:|
+|:-----------:|:----:|:--------------:|
 | title       | true | 動画のタイトル    |
 | description | true | 動画の説明       |
 | video       | true | 動画ファイル      |
