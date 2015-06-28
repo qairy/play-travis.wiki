@@ -1,3 +1,4 @@
+
 # nicofra API
 
 ## Application
@@ -83,7 +84,7 @@ view : `interface.web.video.list`
 - バラメタ :
 
 | 名前 | 必須 | 説明 |
-|:-----------:|:-- -:|:--------------:|
+|:-----------:|:----:|:--------------:|
 | keyword     | true | 動画のタイトルから検索 |
 
 ### GET /videos/ranking - 動画ランキングページ [未]
