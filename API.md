@@ -46,23 +46,17 @@ controller : `controller.web.video.VideoController.watchPage(id: Long)`
 
 view : `interface.web.video.index`
 
-- パラメタ : なし
-
 ### GET /video/:id/stream　- 動画ストリーミング
 
 controller : `controller.web.video.VideoController.streaming(id: Long)`
 
 view : なし
 
-- パラメタ : なし
-
 ### GET /video/:id/thumbnail - 動画サムネイルストリーミング
 
 controller : `controller.web.video.VideoController.streaming(id: Long)`
 
 view : なし
-
-- パラメタ : なし
 
 ### GET /videos/search - 動画検索結果ページ
 
@@ -82,8 +76,6 @@ controller : `controller.web.video.VideoController.ranking`
 
 view : ???
 
-- パラメタ : なし
-
 ## Comment
 
 ### POST /api/v1/video/:id/tweet - コメント投稿 [json]
@@ -92,7 +84,7 @@ controller : `controller.api.v1.comment.CommentApiController.post(id: Long)`
 
 view : なし
 
-- バラメタ : 記入せよ
+- バラメタ記入せよ
 
 | 名前 | 必須 | 説明 |
 |:-----------:|:----:|:--------------:|
@@ -106,23 +98,17 @@ controller : `controller.web.user.UserController.myProfile`
 
 view : `interface.web.user.profile`
 
-- パラメタ : なし
-
 ### GET /user/:id - ユーザープロフィールページ [未]
 
 controller : `controller.web.user.UserController.profile(id: Long)`
 
 view : `interface.web.user.profile`
 
-- パラメタ : なし
-
 ### GET /me/edit - ユーザー編集ページ [未]
 
 controller : `controller.web.user.UserController.editPage`
 
 view : `interface.web.user.edit`
-
-- パラメタ : なし
 
 ### POST /me/edit - ユーザー編集 [未]
 
@@ -140,7 +126,7 @@ controller : `controller.web.tag.TagController.search(name: String)`
 
 view : `interface.web.video.list`
 
-- バラメタ :
+- バラメタ記入せよ
 
 | 名前 | 必須 | 説明 |
 |:-----------:|:----:|:--------------:|
@@ -155,7 +141,7 @@ controller : `controller.api.v1.tag.VideoTagApiController.post`
 
 view : なし
 
-- パラメタ : ???
+- パラメタ : 記入せよ
 
 ### DELETE /api/v1/tag/delete - タグ削除 [json] // 実装確認
 
@@ -167,15 +153,11 @@ controller : `controller.api.v1.marquee.MarqueeApiController.get`
 
 view : なし
 
-- パラメタ : なし
-
 ### GET /admin/marquee - マーキ一覧ページ
 
 controller : `controller.admin.marquee.MarqueeAdminController.get`
 
 view : `interface.admin.marquee.index`
-
-- パラメタ : なし
 
 ### POST /admin/marquee/post - マーキー登録実行
 
@@ -221,15 +203,11 @@ controller : `controller.web.nicorupt.NicoruptController.schedule`
 
 view : なし
 
-- パラメタ : なし
-
 ### GET /admin/nicorupt/medias - ニコ割メディア一覧ページ [未]
 
 controller : `controller.admin.nicorupt.NicoruptMediaAdminController.findAll`
 
 view : ???
-
-- パラメタ : なし
 
 ### POST /admin/nicorupt/media - ニコ割メディア投稿ページ [未]
 
@@ -237,15 +215,11 @@ controller : `controller.admin.nicorupt.NicoruptMediaAdminController.postPage`
 
 view : ???
 
-- パラメタ : なし
-
 ### GET /admin/nicorupt/media - ニコ割メディア投稿 [未]
 
 controller : `controller.admin.nicorupt.NicoruptMediaAdminController.post`
 
 view : ???
-
-- パラメタ : なし
 
 ### GET /admin/nicorupts - ニコ割一覧 [未]
 
@@ -253,15 +227,11 @@ controller : `controller.admin.nicorupt.NicoruptAdminController.findAll`
 
 view : ???
 
-- パラメタ : なし
-
 ### GET /admin/nicorupt/medias - ニコ割投稿ページ
 
 controller : `controller.admin.nicorupt.NicoruptMediaController.postPage`
 
 view : `interface.admin.nicorupt.create`
-
-- パラメタ : なし
 
 ### GET /admin/nicorupt/media - ニコ割投稿
 
@@ -283,15 +253,11 @@ controller : `controller.web.twitter.TwitterController.join`
 
 view : なし
 
-- パラメタ : なし
-
 ### GET /v1/video/:id/tweet - Twitter投稿 [json] // getよりpostに
 
 controller : `controller.api.v1.twitter.TwitterApiController.post(id: Long)`
 
 view : なし
-
-- パラメタ : なし
 
 ## Admin
 
@@ -301,4 +267,3 @@ controller : `controller.admin.Application.index`
 
 view : `interface.admin.index`
 
-- パラメタ : なし
