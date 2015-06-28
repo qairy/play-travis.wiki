@@ -1,4 +1,3 @@
-
 # nicofra API
 
 ## Application
@@ -9,23 +8,17 @@ controller : `controller.web.Application.index`
 
 view : `interface.web.top`
 
-- パラメタ : なし
-
-### GET /login - ログインを実行
+### GET /login - ログイン実行
 
 controller : `controller.web.Application.login`
 
 view : `interface.web.top`
 
-- パラメタ : なし
-
-### GET /logout - ログアウトを実行
+### GET /logout - ログアウト実行
 
 controller : `controller.web.Application.logout`
 
 view : `interface.web.top`
-
-- パラメタ : なし
 
 ## Video
 
