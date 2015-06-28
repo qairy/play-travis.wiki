@@ -28,15 +28,11 @@ controller : `controller.web.video.VideoController.postPage`
 
 view : `interface.web.video.post`
 
-- パラメタ : なし
-
 ### POST /video/post - 動画投稿
 
 controller : `controller.web.video.VideoController.post`
 
 view : `interface.web.video.post`
-
-- バラメタ :
 
 | name | 必須 | 説明 |
 |:-----------:|:----:|:--------------:|
