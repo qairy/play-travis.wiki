@@ -2,7 +2,7 @@
 
 ## Application
 
-### GET / - nicofraトップページ
+### GET / - nicofraトップページ [Free/Html]
 
 controller : `controller.web.Application.index`
 
