@@ -2,19 +2,19 @@
 
 ## Application
 
-### GET / - nicofraトップページ [Free/Html]
+### GET / - nicofraトップページ [Free / Html]
 
 controller : `controller.web.Application.index`
 
 view : `interface.web.top`
 
-### GET /login - ログイン実行
+### GET /login - ログイン実行 [Free/Html]
 
 controller : `controller.web.Application.login`
 
 view : `interface.web.top`
 
-### GET /logout - ログアウト実行
+### GET /logout - ログアウト実行 [Free/Html]
 
 controller : `controller.web.Application.logout`
 
